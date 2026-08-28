@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rishab Rikhiram Sharma — Immersive Experience
 
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Immersive 3D concert site for [Rishab Rikhiram Sharma](https://github.com/ankitbansal2101/rishab-immersive) — Next.js · React Three Fiber · GSAP · Framer Motion · Lenis.
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Import this repo in [Vercel](https://vercel.com/new)
+2. Framework preset: **Next.js** (auto-detected)
+3. Build command: `npm run build` · Output: default
+4. Deploy — no env vars required
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Or with CLI:
+
+```bash
+npx vercel
+```
+
+## Local
+
+```bash
+npm install
+npm run dev
+```
+
+Open the URL Next prints (usually http://localhost:3000).
+
+```bash
+npm run build && npm start
+```
+
+## Stack
+
+- Next.js 16 (App Router)
+- React Three Fiber + Drei + postprocessing
+- GSAP · Framer Motion · Lenis · Zustand
+
+## Content
+
+- Stadium live stage with performance stills
+- Discography + in-page YouTube
+- Achievement constellation (Journey)
+- 2026 Sitar For Mental Health tour dates
+- On-site contact form (localStorage)
+
+No outbound links to a previous studio site for booking — contact stays on this experience.
